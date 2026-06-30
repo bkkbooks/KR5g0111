@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0111/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0111/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈濟真君注生堂靈籤
+  date: '2015-08-29 02:54:18.519683'
+  source:
+    repository: kanripo
+    path: KR5g0111
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0111_000-ZTDZ.yaml, hash: 'sha256:ffaeb261ede2341859e4d3c6a318ec214adc1d238eae9f9249de38c42b2f94b5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0111_000-ZTDZ.markers.yaml, hash: 'sha256:cc614ca294b74e50412c0a986589d921a56cc4a0a22ea189c61bde4633492d44'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0111_SJB_000-320817c
+    span:
+    - body
+    - 0
+    - 2142
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:81dbde3df11433cd5721f5597f3b18a4c648c31427e4af15db53d831b1facc5c
